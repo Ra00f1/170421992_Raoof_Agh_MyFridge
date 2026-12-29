@@ -173,7 +173,7 @@ Sadece kısa ve net sayılarla cevap ver.
 
 if __name__ == '__main__':
 
-    api_key = "AIzaSyAdsfvTluiJ6uzSOAGXDULcOUcdflWPw0I"
+    api_key = "..."
     raf_omru_dict = {
         "yoğurt": 7, "peynir": 14, "yumurta": 21, "domates": 5, "çeri": 5,
         "pirinç": 180, "zeytinyağı": 365, "coca cola": 180,
